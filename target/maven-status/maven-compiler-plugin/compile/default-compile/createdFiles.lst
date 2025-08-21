@@ -1,0 +1,5 @@
+com/techcompany/service/ContactService.class
+com/techcompany/ItCompanyWebsiteApplication.class
+com/techcompany/controller/HomeController.class
+com/techcompany/repository/ContactMessageRepository.class
+com/techcompany/model/ContactMessage.class

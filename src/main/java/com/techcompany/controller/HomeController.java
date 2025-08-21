@@ -45,6 +45,11 @@ public class HomeController {
         return "contact";
     }
 
+    @GetMapping("/careers")
+    public String careers() {
+        return "careers";
+    }
+
     @PostMapping("/contact")
     public String submitContact(@Valid @ModelAttribute("contactMessage") ContactMessage contactMessage,
                                BindingResult result,
